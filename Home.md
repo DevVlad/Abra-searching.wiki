@@ -19,6 +19,6 @@
 - component is not able to recognize when user is at end of menu list
 [[https://github.com/DevVlad/Abra-searching/wiki/praxe.png]]
 - real-life example
-- simple and good looking component for customer
+- simple and good looking component for a customer
 
 
