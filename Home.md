@@ -2,7 +2,7 @@
 
 ## [Select 2](http://select2.github.io)
 [[https://github.com/DevVlad/Abra-searching/wiki/Select2-closed.png]]
-After click this will open.
+- After click this will open.
 [[https://github.com/DevVlad/Abra-searching/wiki/select2.png]]
 - old-fashion design (customer has to click on component to be able to set input)
 - not support dynamic data income
