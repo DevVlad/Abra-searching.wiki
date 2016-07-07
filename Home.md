@@ -1,12 +1,20 @@
 # Welcome to the Abra-searching wiki!
 
-## aasdasd
-
-### asadsda
-
-asdflkjasld jflkasjd flkasdj flkajsd flkj asldk jflkasd jfljkasdf
-alsdkfjl asdlf jalsdkj flaskdj flkasjd flkjasdlf lasdkf lkajsdf
-jmlasdflasjd flasld fjlasdk jflkajsd flkjas dlfkj asldjk fas asdasd
-*asdasdasd* asd asdas asdasd
-
+## [Select 2](http://select2.github.io)
 [[https://github.com/DevVlad/Abra-searching/wiki/select2.png]]
+- old-fashion design (customer has to click on component to be able to set input)
+- not support dynamic data income
+
+
+## [React-Widgets](https://github.com/jquense/react-widgets)
+- similiar to Select 2 version
+- component is not able to recognize when user is at end of menu list
+- old-fashon design
+
+## [Material-UI](http://www.material-ui.com) 
+
+- best solution at this moment
+- component is not able to recognize when user is at end of menu list
+- simple and good looking component for customer
+
+
