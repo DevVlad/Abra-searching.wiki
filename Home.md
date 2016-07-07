@@ -15,9 +15,10 @@
 
 ## [Material-UI](http://www.material-ui.com) 
 [[https://github.com/DevVlad/Abra-searching/wiki/Material-UI.png]]
-[[https://github.com/DevVlad/Abra-searching/wiki/praxe.png]]
 - best solution at this moment
 - component is not able to recognize when user is at end of menu list
+[[https://github.com/DevVlad/Abra-searching/wiki/praxe.png]]
+- real-life example
 - simple and good looking component for customer
 
 
